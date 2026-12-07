@@ -1,3 +1,4 @@
+<p>
 <a href="https://moxy.codes">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moxylang/.github/main/profile/art/banner/dark.png">
@@ -5,6 +6,7 @@
     <img src="https://raw.githubusercontent.com/moxylang/.github/main/profile/art/banner/dark.png" width="100%" alt="Moxy. Giving C Super Powers. A C11 superset, MIT licensed. The picture shows shapes.mxy, a 19 line program with a tagged enum and a match, and its output: total area: 9.14159.">
   </picture>
 </a>
+</p>
 
 Moxy is C with strings, lists, maps, `match`, `Result`, closures and automatic memory management added. It is a superset of C11: ordinary C compiles unchanged in a `.mxy` file, it calls any C library directly, and it builds with the C compiler and flags you already use, so a project can move over one file at a time.
 
