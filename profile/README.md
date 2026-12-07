@@ -38,7 +38,7 @@ Homebrew, asdf, Linux packages and building from source are in the [install note
 
 ## Repositories
 
-| | |
+| Repository | What is in it |
 |---|---|
 | [moxy](https://github.com/moxylang/moxy) | The compiler, standard library, `moxylsp` language server and docs. Written in Moxy; `make` needs only a C compiler to bootstrap it. |
 | [gui](https://github.com/moxylang/gui) | Native desktop UI for macOS, Linux and Windows: elements, layout, controls, text and GPU drawing. [gui.moxy.codes](https://gui.moxy.codes) |
